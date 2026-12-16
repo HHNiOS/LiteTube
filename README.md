@@ -8,6 +8,12 @@
 
 **LiteTube** là ứng dụng xem YouTube siêu nhẹ viết bằng **Swift (UIKit)** dành cho **iOS 12.2+** (tối ưu từ iPhone SE 2016 đến các máy đời mới). App không quảng cáo, hỗ trợ phát nền khi tắt màn hình, thu nhỏ kiểu mini-player và chạy trực tiếp từ iPhone không cần server trung gian.
 
+### Ảnh demo thực tế *(đã test trực tiếp trên máy iPhone SE 2016)*
+
+| Khám phá | Shorts | Tìm kiếm | Thư viện | Cài đặt |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Khám phá](screenshots/01-home.jpg) | ![Shorts](screenshots/02-shorts.jpg) | ![Tìm kiếm](screenshots/03-search.png) | ![Thư viện](screenshots/04-library.png) | ![Cài đặt](screenshots/05-settings.jpg) |
+
 ### Tính năng chính
 - **Tự chủ trên iPhone (Direct InnerTube) + Invidious dự phòng:** Gọi thẳng YouTube InnerTube (`/search`, `/next`, `/browse`) ngay trên thiết bị, không lo server công khai chết hay giới hạn IP; tự động chuyển sang Invidious (và tự dò instance sống qua `api.invidious.io`) nếu cần.
 - **Không quảng cáo & SponsorBlock:** Phát video sạch quảng cáo, tích hợp **SponsorBlock** tự động bỏ qua đoạn tài trợ/intro/outro.
@@ -42,6 +48,12 @@ File xuất ra:
 ## English
 
 **LiteTube** is a lightweight, ad-free **Swift (UIKit)** YouTube client for **iOS 12.2+** (tuned for both compact devices like iPhone SE 2016 and modern iPhones). It supports background audio playback, a YouTube-style persistent mini-player, vertical Shorts, and runs directly from the user's device without requiring an external backend.
+
+### Screenshots *(tested on iPhone SE 2016)*
+
+| Explore | Shorts | Search | Library | Settings |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Explore](screenshots/01-home.jpg) | ![Shorts](screenshots/02-shorts.jpg) | ![Search](screenshots/03-search.png) | ![Library](screenshots/04-library.png) | ![Settings](screenshots/05-settings.jpg) |
 
 ### Key Features
 - **On-Device InnerTube Engine + Invidious Fallback:** Queries YouTube InnerTube endpoints (`/search`, `/next`, `/browse`) directly from the iPhone, with automatic failover to Invidious (plus live instance discovery via `api.invidious.io`).
